@@ -66,6 +66,13 @@
       "projectId": "0a31494a-c20f-4bf8-96f6-be2c75863d0b",
       "schemaVersion": 1
     },
+    "context-mode/dashboard": {
+      "projectId": "670a4c75-c5cb-46fc-ac58-811ef7eca5d6",
+      "resolvedPermissions": {
+        "allowsUserInteractions": true
+      },
+      "schemaVersion": 1
+    },
     "swarm/swarm_board": {
       "projectId": "c531a4ec-4005-47da-8db2-570381a1217c",
       "resolvedPermissions": {},
