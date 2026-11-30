@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "Roblox_Studio": {
+      "args": [
+        "/c",
+        "cd /d %LOCALAPPDATA%\\Roblox \u0026\u0026 .\\mcp.bat"
+      ],
+      "command": "cmd.exe",
+      "disabled": true
+    },
+    "chrome-devtools-mcp": {
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest"
+      ],
+      "command": "npx"
+    },
+    "unityMCP": {
+      "serverUrl": "http://127.0.0.1:8088/mcp"
+    }
+  }
+}

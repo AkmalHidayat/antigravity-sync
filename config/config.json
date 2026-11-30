@@ -1,0 +1,165 @@
+{
+  "plugins": {
+    "agy-powertools": {
+      "enabled": true
+    },
+    "android-cli-plugin": {
+      "enabled": false,
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/android-cli-plugin",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.0.16625370"
+      }
+    },
+    "canva": {
+      "enabled": false,
+      "installedFrom": {
+        "id": "antigravity-plugins-partners/plugin/canva",
+        "marketplace": "antigravity-plugins-partners",
+        "version": "1.0.0-agy.b0e08437"
+      }
+    },
+    "chrome-devtools-plugin": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/chrome-devtools-plugin",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.10.1"
+      }
+    },
+    "context7": {
+      "enabled": true,
+      "installedFrom": {
+        "id": "antigravity-plugins-partners/plugin/context7",
+        "marketplace": "antigravity-plugins-partners",
+        "version": "1.0.1"
+      }
+    },
+    "firebase": {
+      "enabled": false
+    },
+    "modern-web-guidance-plugin": {
+      "enabled": true
+    },
+    "ponytail": {
+      "enabled": true
+    },
+    "unity": {
+      "enabled": true,
+      "installedFrom": {
+        "id": "antigravity-plugins-partners/plugin/unity",
+        "marketplace": "antigravity-plugins-partners",
+        "version": "0.1.9-beta"
+      }
+    }
+  },
+  "sidecars": {
+    "agy-powertools/inspector": {
+      "projectId": "eb66f9fa-70f3-466b-aa5a-d296c8503e3e",
+      "resolvedPermissions": {},
+      "schemaVersion": 1
+    },
+    "android-cli-plugin/compose-preview": {
+      "projectId": "f3d9a039-9f58-46cb-9537-e08ea6df70e9",
+      "schemaVersion": 1
+    },
+    "android-cli-plugin/device-hub": {
+      "projectId": "0a31494a-c20f-4bf8-96f6-be2c75863d0b",
+      "schemaVersion": 1
+    },
+    "swarm/swarm_board": {
+      "projectId": "c531a4ec-4005-47da-8db2-570381a1217c",
+      "resolvedPermissions": {},
+      "schemaVersion": 1
+    }
+  },
+  "userSettings": {
+    "artifactReviewMode": "ARTIFACT_REVIEW_MODE_ALWAYS",
+    "autoExecutionPolicy": "CASCADE_COMMANDS_AUTO_EXECUTION_EAGER",
+    "browserJsExecutionPolicy": "BROWSER_JS_EXECUTION_POLICY_TURBO",
+    "enableSoundsForSpecialEvents": true,
+    "enableTerminalSandbox": false,
+    "globalPermissionGrants": {
+      "allow": [
+        "execute_url(instagram.com)",
+        "execute_url(id.linkedin.com)",
+        "execute_url(rocketreach.co)",
+        "execute_url(pddikti.kemdikbud.go.id)",
+        "execute_url(bing.com)",
+        "execute_url(youtube.com)",
+        "execute_url(github.com)",
+        "read_url(rocketreach.co)",
+        "command(node -v; npm -v)",
+        "read_url(localhost/index.html)",
+        "read_url(localhost/src)",
+        "read_url(github.com)",
+        "read_url(raw.githubusercontent.com)",
+        "mcp(chrome-devtools-mcp/list_pages)",
+        "mcp(chrome-devtools-mcp/navigate_page)",
+        "mcp(chrome-devtools-mcp/take_snapshot)",
+        "mcp(chrome-devtools-mcp/take_screenshot)",
+        "mcp(chrome-devtools-mcp/click)",
+        "mcp(chrome-devtools-mcp/fill)",
+        "mcp(chrome-devtools-mcp/press_key)",
+        "mcp(unityMCP/read_console)",
+        "mcp(unityMCP/refresh_unity)",
+        "mcp(unityMCP/find_gameobjects)",
+        "mcp(unityMCP/manage_prefabs)",
+        "mcp(unityMCP/execute_code)",
+        "mcp(unityMCP/manage_editor)",
+        "read_url(code2flow.com)",
+        "read_url(codetoflow.com)",
+        "mcp(chrome-devtools-mcp/new_page)",
+        "mcp(chrome-devtools-mcp/evaluate_script)",
+        "mcp(chrome-devtools-mcp/close_page)",
+        "read_url(console.groq.com)",
+        "mcp(chrome-devtools-mcp/list_console_messages)",
+        "mcp(chrome-devtools-mcp/resize_page)",
+        "mcp(unityMCP/execute_menu_item)",
+        "mcp(unityMCP/manage_scene)",
+        "mcp(unityMCP/manage_components)",
+        "mcp(unityMCP/manage_gameobject)",
+        "read_url(simap.smaitalfityankuburaya.com)",
+        "mcp(chrome-devtools-mcp/list_network_requests)",
+        "mcp(chrome-devtools-mcp/wait_for)",
+        "mcp(unityMCP/run_tests)",
+        "mcp(unityMCP/get_test_job)",
+        "mcp(unityMCP/manage_camera)",
+        "mcp(unityMCP/set_active_instance)",
+        "read_file(D:/Project/Shared/FACTORY-QUEST-main/Assets/_Project/Core/FactoryQuestConstants.cs)",
+        "read_file(D:/Project/Shared/FACTORY-QUEST-main/Assets/_Project/Infrastructure/Api/FactoryQuestApiContracts.cs)",
+        "read_file(D:/Project/Shared/FACTORY-QUEST-main/Assets/_Project/Infrastructure/Api/FactoryQuestApiClient.cs)",
+        "read_file(D:/Project/Shared/FACTORY-QUEST-main/Assets/_Project/Presentation/Common/FactoryQuestIngameUI.cs)",
+        "read_file(D:/Project/Shared/FACTORY-QUEST-main/Assets/_Project/Infrastructure/Api/FactoryQuestTestBridge.cs)",
+        "read_file(D:/Project/Shared/FACTORY-QUEST-main/Assets/_Project/Presentation/Menu/FactoryQuestMenuUI.cs)",
+        "read_file(D:/Project/Shared/FACTORY-QUEST-main/Assets/_Project/Presentation/Common/FactoryStationView.cs)",
+        "read_file(D:/Project/Shared/FACTORY-QUEST-main/Assets/_Project/Editor/FactoryQuestIngameBackendTestRunner.cs)",
+        "read_file(D:/Project/Shared/BE_Factory_Quest/package.json)",
+        "read_file(D:/Project/Shared/BE_Factory_Quest/src/main.ts)",
+        "read_file(D:/Project/Shared/BE_Factory_Quest/src/app.module.ts)",
+        "read_file(D:/Project/Shared/BE_Factory_Quest/tsconfig.json)",
+        "read_file(D:/Project/Shared/BE_Factory_Quest/vitest.config.ts)",
+        "read_file(D:/Project/Shared/BE_Factory_Quest/src/app.controller.ts)",
+        "read_file(D:/Project/Shared/BE_Factory_Quest/src/app.service.ts)",
+        "read_file(D:/Project/Shared/BE_Factory_Quest/src/common/interceptors/transform.interceptor.ts)",
+        "read_file(D:/Project/Shared/BE_Factory_Quest/src/modules/gamification/gamification.controller.ts)",
+        "read_file(D:/Project/Shared/BE_Factory_Quest/src/modules/gamification/gamification.service.ts)",
+        "read_file(D:/Project/Shared/BE_Factory_Quest/Dockerfile)",
+        "read_file(D:/Project/Shared/BE_Factory_Quest/start_dev.bat)",
+        "read_file(D:/Project/Shared/BE_Factory_Quest/test/app.e2e-spec.ts)",
+        "read_file(D:/Project/Shared/BE_Factory_Quest/src/app.controller.spec.ts)",
+        "read_file(D:/Project/Shared/BE_Factory_Quest/.env.example)"
+      ]
+    },
+    "nonWorkspaceFileAccessPolicy": "AGENT_SETTING_POLICY_ALLOW",
+    "orchestratorExecutorModel": "MODEL_PLACEHOLDER_M533",
+    "orchestratorModel": "MODEL_UNSPECIFIED",
+    "permissionGrantsV2Migrated": true,
+    "permissionPreset": "AGENT_PERMISSION_PRESET_TURBO",
+    "remoteControlEnabled": true,
+    "remoteControlHostname": "Dekstop Kental",
+    "sandboxEnabledAtV2Migration": false,
+    "themeMode": "THEME_MODE_DARK",
+    "useAiCredits": true,
+    "verboseConversationSteps": true
+  }
+}

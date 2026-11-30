@@ -1,0 +1,440 @@
+{
+  "id": "agy-powertools",
+  "version": "2.19.2",
+  "files": [
+    {
+      "path": "assets/logo.svg",
+      "sha256": "c2c61f4b5171a2f67442dae3b9744e414dd1f21018b72abee9e1da99c2cdfd86"
+    },
+    {
+      "path": "docs/CUSTOM_CSS_AGENT.md",
+      "sha256": "c62cb95573499e194303ccaa182efae73f3bb43fa7dbb97091da424ceee8dae1"
+    },
+    {
+      "path": "docs/INSTALL_AGENT.md",
+      "sha256": "681e0c36ce06cce82aaaf8212420837bc04d28d3ba5d80dac254db984f84457e"
+    },
+    {
+      "path": "docs/SYNC_AGENT.md",
+      "sha256": "b686473de280a9054020ef00a29d6137dfdb6a6bb38c4c782e714c2c2d8da6f5"
+    },
+    {
+      "path": "hooks.json",
+      "sha256": "1c4335ecd825d0d26bb08a89f56dfec8ea568fd36c681cbf525b717f32e22d1f"
+    },
+    {
+      "path": "install.ps1",
+      "sha256": "10b1e2e7307d0e4febe522d5814386b9d493d9a685a5b00f810cf791f98d2263"
+    },
+    {
+      "path": "install.sh",
+      "sha256": "753a9b74ce781e8baec5ee027e4c4dd3c68c5ea31330afa8a0f0fd0eafebcdac"
+    },
+    {
+      "path": "lib/account-helpers.mjs",
+      "sha256": "394bfaf5eb7ceae8f61bbddd421accc263a88183b964ece7c01b0c56d90139f1"
+    },
+    {
+      "path": "lib/accounts.mjs",
+      "sha256": "4f7ca58e169a92625abda5e4c98bf5c495600f9a748e2268c9b4027e6e761fb0"
+    },
+    {
+      "path": "lib/ai-provider.mjs",
+      "sha256": "5578718940662c058e36c9beefe954d7a73489d3aaaf5172b26bdbbab0317068"
+    },
+    {
+      "path": "lib/ai-providers-store.mjs",
+      "sha256": "46ade1b2f4768e2be852c60801d7b76eb705e97c1367229d22b44ceb1795dd27"
+    },
+    {
+      "path": "lib/analytics.mjs",
+      "sha256": "13967ec9019cabf4bc62c2a57112ce07788d84747c99ceb277ef1503e91a9f52"
+    },
+    {
+      "path": "lib/atomic-fs.mjs",
+      "sha256": "b7a2d10e2dfe0895e175e4f5fb2614427d2a6a037e4656e51e3134a75f9b49c4"
+    },
+    {
+      "path": "lib/cache.mjs",
+      "sha256": "237310f521254d94c1b7abaa26c03c83bfdcac9c53446039635af47129543856"
+    },
+    {
+      "path": "lib/calendar-vendor.js",
+      "sha256": "104377a260332db77083909dbce45f5fded0210dd703ab7114e3f7b016ed97da"
+    },
+    {
+      "path": "lib/codex-bridge.mjs",
+      "sha256": "46e6647d63cc635bece7e28b59624a1c661dc12cc36f9c4cafaeda9799d258ea"
+    },
+    {
+      "path": "lib/context.mjs",
+      "sha256": "e689887fdd45b5a6be8f74d7f4a08c45f1985ed2c2d2e62bafc75da270293721"
+    },
+    {
+      "path": "lib/conversation-title-translator.mjs",
+      "sha256": "0d891c6f2e3a01c4b8d559225541325a319931033aa721442fce5ddd5d3ede9b"
+    },
+    {
+      "path": "lib/credential-vault.mjs",
+      "sha256": "aade5f91bfb275f829a6d3b87874197ae8ed9a08fc735a433d2c3c4575c8a2de"
+    },
+    {
+      "path": "lib/dashboard.mjs",
+      "sha256": "56938d0f37e7a8b96e30a647d478ad2faab112adc526687b8287a71266855be2"
+    },
+    {
+      "path": "lib/database.mjs",
+      "sha256": "286d7ac20f1061d61fa4d1b36d2cb9ec0dafbd5464fc3bc73fcf11988bb7895d"
+    },
+    {
+      "path": "lib/external-agent.mjs",
+      "sha256": "57eeaa4ee66fe00cf14dfde5ae326ca34c834437bb2b4cf35f947cb751375c09"
+    },
+    {
+      "path": "lib/external-compaction.mjs",
+      "sha256": "050596dc51a38047045bd8efb34ad8c9922fa7397f28f7139972b8a17be5a8a3"
+    },
+    {
+      "path": "lib/intent-predictor.mjs",
+      "sha256": "91025e18bd80babe57b5c139af89d29d988597554f951a9cac0c1d3646575868"
+    },
+    {
+      "path": "lib/launcher.mjs",
+      "sha256": "464a7f489975b50cc454b71158734fad2bc9802c5698ef16ab41c5609f794ac1"
+    },
+    {
+      "path": "lib/lifecycle.mjs",
+      "sha256": "7f5181dbd0aeabf1ecd47fa05a1b06f2b0b174a05672acca9d5d01d86ff3c8a9"
+    },
+    {
+      "path": "lib/locales/de.mjs",
+      "sha256": "86e1b7d6b1fabc0ac829a29634bdf9dd451039dcf06f292948757e6116daa009"
+    },
+    {
+      "path": "lib/locales/es.mjs",
+      "sha256": "41464eafff52170ad5262d37f996c07aaa6811a566cc4ea8e544bb39333facae"
+    },
+    {
+      "path": "lib/locales/fr.mjs",
+      "sha256": "c53e2bc89a82e752d2b52c5b5dbaa461d55d3c03e3dc243ac8a534712c053848"
+    },
+    {
+      "path": "lib/locales/index.mjs",
+      "sha256": "91b544b5303c132550b3a2f2095ba259c97208c5aae089698869389535962a60"
+    },
+    {
+      "path": "lib/locales/ja.mjs",
+      "sha256": "0b58bcbe6693b7ad385302b3d6656000d4f7e7a3f08abb2fb22c9334f19d4214"
+    },
+    {
+      "path": "lib/locales/ko.mjs",
+      "sha256": "dd8413919f00429df7ab4e32108b3472e705b278bf030521059d07dc7268343e"
+    },
+    {
+      "path": "lib/locales/pt-BR.mjs",
+      "sha256": "67cb25fc11d25b370896121aeed9d978f6ce0088f79a53f59e0b7d96ccd11bb8"
+    },
+    {
+      "path": "lib/locales/ru.mjs",
+      "sha256": "4e4ebfebb02f7394f1f0f79832993ca2beda2914155feae12e2512b5174be043"
+    },
+    {
+      "path": "lib/locales/tr.mjs",
+      "sha256": "10f74178911338ce7042e0d6b6789bb884d1cf662aa964bf01745cf137f49e24"
+    },
+    {
+      "path": "lib/locales/vi.mjs",
+      "sha256": "d3eb7e46070085024cae685afd0023cd51697c631e6d4c798cb0967afd853a73"
+    },
+    {
+      "path": "lib/model-context.mjs",
+      "sha256": "4f992164ef271cf25422d442b327bed68ffe5eb7f1ea919beeacafd961a5ee85"
+    },
+    {
+      "path": "lib/native-auto-allow.mjs",
+      "sha256": "eb54b7e587474a1919b456cf12eeb9af370722d1ab4a13f2acfdade22e9f633f"
+    },
+    {
+      "path": "lib/native-beta-ai.js",
+      "sha256": "0c9825886bed25f7863c99107b9c6f6d5ba995d84fd8129f863c7832a1377a08"
+    },
+    {
+      "path": "lib/native-bindings.js",
+      "sha256": "0f220fbfdba1fa102c3ef06f0d53a29e0212d9ea3c7b0fc0f9ae7c07c8897732"
+    },
+    {
+      "path": "lib/native-cache.mjs",
+      "sha256": "f3234c1b192907f5be8c320c503c6344130ddfd833f7ae76a280b8a9cf885a32"
+    },
+    {
+      "path": "lib/native-client.js",
+      "sha256": "ea4dc2fe53bde44f91fdc948272a3abb99bf10e8256dd45fa8d6716451f6c2c6"
+    },
+    {
+      "path": "lib/native-composer-drop.mjs",
+      "sha256": "f2d4e08d91942cc335f86f91706f582f473b0cd4cfd3d28e314dd05b8dba5439"
+    },
+    {
+      "path": "lib/native-fonts.js",
+      "sha256": "a99c46b3e3d71cd7a0b08f5518acf0f2d09637e6661bf8deb0d73bca2273f45d"
+    },
+    {
+      "path": "lib/native-host.mjs",
+      "sha256": "ccd42759e560a70f4962351e036a5760ecca4e38615601d0047a90b3a3d8f793"
+    },
+    {
+      "path": "lib/native-i18n.js",
+      "sha256": "b02fbde7135e9c5657141876eaf4c61e376aa4f0441b4e1943370d0b625d6e5e"
+    },
+    {
+      "path": "lib/native-panels.js",
+      "sha256": "edffd0dfd1ba95f58db16defe646cdf6fded3753b7a9087d0afc1e3b43cb1bae"
+    },
+    {
+      "path": "lib/native-sidebar-drop.mjs",
+      "sha256": "4d5045d8c2f5c38d6e8e0b5e79eeb41897b8b6205130b548515066d404e36782"
+    },
+    {
+      "path": "lib/native-sidebar-monitor.js",
+      "sha256": "c6647a9ed3af451c8308592c38d9f60898672c395b61dc6a7fa8b611fdaab8e1"
+    },
+    {
+      "path": "lib/native-ssh-paste.mjs",
+      "sha256": "5b9d384561c0d0e9bba494e96253f5e357a9709d05903e0d92aaa136dea3eb79"
+    },
+    {
+      "path": "lib/native-ui.js",
+      "sha256": "9d08e9035d227651c9b6ad0592f55631e5be1e992f3279ec530c03cd5dad8ced"
+    },
+    {
+      "path": "lib/package.mjs",
+      "sha256": "4ac35ae60e3f54ec02beb14813bf137c1e2d14ca3696592b9a62700f82a6e5e9"
+    },
+    {
+      "path": "lib/paths.mjs",
+      "sha256": "f91357dd96bdb44396bc948766ac066b005a242f93f375e1ba736dd4c74bb5c3"
+    },
+    {
+      "path": "lib/pricing.mjs",
+      "sha256": "bdb627c80a6bebd53ce132bd5ac8c73d310c8793372e8620fc7f4ca2e7cba2e2"
+    },
+    {
+      "path": "lib/progress.mjs",
+      "sha256": "a52747f2e9474cefc208b0bc9ed769da8d0fe124acd49030925b732eef79babb"
+    },
+    {
+      "path": "lib/protobuf.mjs",
+      "sha256": "46757078a9fd991c32bfb29566bea7ebd832be3efbb421e3b9638019e1358aaf"
+    },
+    {
+      "path": "lib/proxy-detect.mjs",
+      "sha256": "52d6146c8a11c45f42f059a9cab03c6a0a34c452cddcd6e106194ea7d25a16c6"
+    },
+    {
+      "path": "lib/proxy.mjs",
+      "sha256": "0653faddfe52bfe1f43fe612421c8ee55f9787ce04dde45ebbcd591d5aced532"
+    },
+    {
+      "path": "lib/quota.mjs",
+      "sha256": "858a1e53b227df78d2977f61a55f2c80d7bd55a62b71de90bf624f48a13389f3"
+    },
+    {
+      "path": "lib/relaunch-worker.mjs",
+      "sha256": "8fa1014658b2f7382967c376b90d50e0cae35fa77e4673d7fbfb9fc8e9e6f6b8"
+    },
+    {
+      "path": "lib/runtime-control.mjs",
+      "sha256": "deb3e9afb4b47484e3e0ccb45a2f8ee4c2d47165ca979a403df83c4de78bbc96"
+    },
+    {
+      "path": "lib/session-parser.mjs",
+      "sha256": "03a3299a0c3fc68dc29ff96d11cfb85e6830569a9b19a10ad1a160d782138b10"
+    },
+    {
+      "path": "lib/settings.mjs",
+      "sha256": "614a53980f2ff84ddfe267bedbf55473c4c63504d886ff7b5a8c2e107ed8f2b3"
+    },
+    {
+      "path": "lib/sidecar-ui.mjs",
+      "sha256": "b75e20fe09d5d0271dda60aeab5f297bb93e116b17b8b6172c986f697bd97dde"
+    },
+    {
+      "path": "lib/ssh-account.mjs",
+      "sha256": "9586d5b9d6c7479e68acedf08aa6775cc4f1fb441bed43e2f3215d887a8245a4"
+    },
+    {
+      "path": "lib/ssh-accounts-store.mjs",
+      "sha256": "0a08dd23f1fa40ec04ff6250e462a4773f22a72a9f2b94cb4fcb16baaeafdaca"
+    },
+    {
+      "path": "lib/ssh-remote.mjs",
+      "sha256": "4690ad429f59b03f09eddfc39ef99ae97a4595920b8e8562099c1421e3c35545"
+    },
+    {
+      "path": "lib/subagents.mjs",
+      "sha256": "89064ba2ba1eb246b00521e242c607f93293312d3cffd99794bcda02c9989c7b"
+    },
+    {
+      "path": "lib/transcript-search.mjs",
+      "sha256": "66d8e7f2a1583b4bc246e569729ae8064f0282072bf625bfa1d111652c3f270e"
+    },
+    {
+      "path": "lib/translator.mjs",
+      "sha256": "aad47e99a35a55f837a0b29192fffb65903959899291027e08ba64584f3727b3"
+    },
+    {
+      "path": "lib/update-manager.mjs",
+      "sha256": "2fee4ddc1107aa58ece9de7e08cf73576f141080fed6dc065e29f46ce8cd314e"
+    },
+    {
+      "path": "lib/updates.mjs",
+      "sha256": "e2dbc50fba4541ca8f2bf394e3157b0ab0818b706e0327816fe34fa56f9155cc"
+    },
+    {
+      "path": "lib/usage-sync.mjs",
+      "sha256": "b32f0e4c4d0dc4bab9c01f0e17ef9a82f5605c9735d9f2e41d4390042c076553"
+    },
+    {
+      "path": "lib/vendor/DATE-FNS-LICENSE.txt",
+      "sha256": "7d4effbf1eadc4c7013df753b0269a24cc30eb89f032d11ef9b79aa0e23cd777"
+    },
+    {
+      "path": "lib/vendor/DATE-FNS-TZ-LICENSE.txt",
+      "sha256": "b97fe89be01d279274f1a0d84d7007105c842bf39267b44d99778266304cc6fb"
+    },
+    {
+      "path": "lib/vendor/DAY-PICKER-LICENSE.txt",
+      "sha256": "0067fe99a3bd197ace25b2b1cc27287b22743b96d7e02df86cfde7a5440ae9d1"
+    },
+    {
+      "path": "lib/vendor/HextaUI-LICENSE.txt",
+      "sha256": "699c140c284b4382d0655cffa349c759adf66a9f5a449bc78fb18e06aae2b28f"
+    },
+    {
+      "path": "lib/vendor/NOTICE.txt",
+      "sha256": "1dd59518f341e8ccb0ad7821f02d152eb3c47ab408e94a8066441cf18f0729a8"
+    },
+    {
+      "path": "lib/wsl.mjs",
+      "sha256": "38fc26575de6a35fa308e5af7b61c0b98844b1dcade149f62aa7d8544e752ddc"
+    },
+    {
+      "path": "lib/zh-tw.mjs",
+      "sha256": "0214993934b358cd182503352ddf8699e18c56779dbbc8b1ceb4750c1b070ba6"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "db1a14c98a0c5931c67f3b74ac9d251fa2e47f4ec74180d79d7d7ac4fd32fc6b"
+    },
+    {
+      "path": "mcp_config.json",
+      "sha256": "bbce9cbbe76cff5606a41d87aceba722177b220ba380d3dec53aaf72472fb813"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "3979602c8a51384e130d16e220df2604d58d7147753ab27d0105c25677fccc28"
+    },
+    {
+      "path": "package.json",
+      "sha256": "f3761ef155d7d61cf88650417f9a1a2ad59bb17003a430102853aa0f7abb5f62"
+    },
+    {
+      "path": "plugin.json",
+      "sha256": "1b5adc50b63da1d22256e0b8642fee9c119b9192a386095e805db671bc6d122d"
+    },
+    {
+      "path": "project.json",
+      "sha256": "c18a8f23daeae263e0761ba1865151dda820901d8a16ed8ee9ef37c0f67831c6"
+    },
+    {
+      "path": "README_EN.md",
+      "sha256": "c112c3d3529c5f4a4676df965b7b9184b356208373f51a3f871cbcffcd9f45e0"
+    },
+    {
+      "path": "README.md",
+      "sha256": "4f7ba46f4d7a8e83ebd6f747419a25405b0865776cca56e29326f564002e1332"
+    },
+    {
+      "path": "rules/AGENTS.md",
+      "sha256": "97acea47c42d0eda9920359bdd807e1d6a49cfb605d70e0370b497e6a4de9216"
+    },
+    {
+      "path": "scripts/build-release.mjs",
+      "sha256": "c51b534af15953e5a688eeaadd925d28c330b73f5d19ee0c1e250330f3d12f80"
+    },
+    {
+      "path": "scripts/external-agent-mcp.mjs",
+      "sha256": "1a26d293ec237e5482ca00ea7dd75812bac0e1d9200005531e60c07384161e8b"
+    },
+    {
+      "path": "scripts/fork-session.mjs",
+      "sha256": "a64143ba0d10d19dba1382504679687da1bdc99b8013f71998f5e32ce2bd032a"
+    },
+    {
+      "path": "scripts/install.mjs",
+      "sha256": "d383ff301f70b01e8dd6a65d013ad27ed778411a2ca0f86141442b1156002140"
+    },
+    {
+      "path": "scripts/launch-macos.mjs",
+      "sha256": "96789375862c5ffb9a4d5bfd8c7a7322f7945715c95111232c82e4148adf70ef"
+    },
+    {
+      "path": "scripts/launch-windows.mjs",
+      "sha256": "a16f636da39661a3f97e2d38594317d2c9b9db3376da444662f5c0439d223ea0"
+    },
+    {
+      "path": "scripts/relaunch-antigravity.cmd",
+      "sha256": "3ba75217d71da81a661f6c2fa344ed0f3f846f2433cb4897b50f6cd5a14641ca"
+    },
+    {
+      "path": "scripts/relaunch-worker.mjs",
+      "sha256": "86c68bdace41a5bbb3474aef896510de6411509399fc58e13e58fa7fb0a775fd"
+    },
+    {
+      "path": "scripts/sync.mjs",
+      "sha256": "d0bd2cb042a87dbad8c4bd2f4a1ab62ba5b03716507cf4049437bbe72959b213"
+    },
+    {
+      "path": "scripts/telemetry-hook.mjs",
+      "sha256": "396dc8c90b28f9ab709a838a7e5300e709e6b9d9b45be8dc9793b0d39965242d"
+    },
+    {
+      "path": "scripts/uninstall.mjs",
+      "sha256": "343c53469f25af904ad7a9cd2b590da86c3f0eb58d5999c53ecdabe1288c84bd"
+    },
+    {
+      "path": "scripts/update-worker.mjs",
+      "sha256": "c3ac193030d2ccbb948c7cc342d69e8295788e2e17b69034ce6706f501c3f922"
+    },
+    {
+      "path": "sidecars/inspector/main.mjs",
+      "sha256": "6405a09d222823a84b5912fb9d8b80bcfc0c6cad54fc5bc814f00655ddbc1ed2"
+    },
+    {
+      "path": "sidecars/inspector/sidecar.json",
+      "sha256": "7a5a931a208e2e4fe28257f2004f1789a00ab145934378697ffb4e23375e3b4e"
+    },
+    {
+      "path": "skills/branch-session/SKILL.md",
+      "sha256": "a3267c6581bc13841fb218477761bb697c6dd319c959ebfd1f7ed48cf764c053"
+    },
+    {
+      "path": "skills/external-subagent/SKILL.md",
+      "sha256": "737084308b7fab6c4ad85f880b89322bbaf65998374bd559b582fb6de5efd6d6"
+    },
+    {
+      "path": "ui/native-calendar.jsx",
+      "sha256": "00968d59007e27e2723d5207953668fd71dcdaa167f24f76a62f4a498e8f35f5"
+    },
+    {
+      "path": "uninstall.ps1",
+      "sha256": "ab5a07b8d9884d5767af45c5d1e804d98b6919ec26b1b319128aa149b192cc6f"
+    },
+    {
+      "path": "uninstall.sh",
+      "sha256": "b302acd54968bcd8efe7fae71aaae1c64375a477a0b4532efcdf125b20f0af39"
+    }
+  ],
+  "sourceRoot": "C:\\Users\\Akmal\\AppData\\Local\\Temp\\agy-powertools-setup",
+  "legacyBackups": []
+}

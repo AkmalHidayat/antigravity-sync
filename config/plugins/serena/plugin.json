@@ -1,0 +1,18 @@
+{
+  "name": "serena",
+  "displayName": "Serena",
+  "version": "2.1.0",
+  "description": "Semantic LSP code navigation, symbol search, and targeted refactoring MCP server for large codebases.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Activate the current project using serena's activation tool",
+    "Find all references to this symbol across the codebase with Serena",
+    "Give me a symbol overview of this module using Serena"
+  ],
+  "author": {
+    "name": "Oraios AI",
+    "url": "https://github.com/oraios"
+  },
+  "homepage": "https://github.com/oraios/serena",
+  "repository": "https://github.com/oraios/serena"
+}

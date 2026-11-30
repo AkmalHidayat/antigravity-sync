@@ -1,0 +1,18 @@
+{
+  "name": "ponytail",
+  "displayName": "Ponytail",
+  "version": "5.3.3",
+  "description": "Lazy senior dev mode for AI agents: smallest complete diff, pragmatic code review, repo audit, and shortcut debt tracking.",
+  "author": {
+    "name": "Dietrich Gebert",
+    "url": "https://github.com/DietrichGebert"
+  },
+  "homepage": "https://github.com/DietrichGebert/ponytail",
+  "repository": "https://github.com/DietrichGebert/ponytail",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Review my current uncommitted diff with ponytail-review",
+    "Audit this repository for bugs, security risks, and over-engineering with ponytail-audit",
+    "List all deferred shortcut comments in this project with ponytail-debt"
+  ]
+}

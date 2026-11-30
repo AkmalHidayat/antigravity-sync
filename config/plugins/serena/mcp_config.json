@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "serena": {
+      "command": "C:/Users/Akmal/.local/bin/serena.exe",
+      "args": [
+        "start-mcp-server",
+        "--context=antigravity",
+        "--open-web-dashboard",
+        "false"
+      ]
+    }
+  }
+}
